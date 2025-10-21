@@ -41,7 +41,7 @@ The .jar mod file is available in this repository.
 ## 💬 Contact
 
 YouTube: [Ov3rSacha](https://youtube.com/@Ov3rSachaOff) 
-Gmail: [Mail] (mailto:mrsachafaitdesvideo@gmail.com) 
+Gmail: [Mail] (https://mailto:mrsachafaitdesvideo@gmail.com) 
 
 ---
 
